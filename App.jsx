@@ -1,12 +1,11 @@
-// src/App.jsx
-
+import React from "react";
+import Parent from "./Parent";
 import "./App.css";
-import SelfIntroduction from "./SelfIntroduction";
 
 function App() {
   return (
-    <div className="container">
-      <SelfIntroduction />
+    <div>
+      <Parent />
     </div>
   );
 }
